@@ -1,9 +1,19 @@
 ---
 author: Remco Bouckaert, Walter Xie, Fábio K. Mendes, Eva Li and Alexei Drummond
-level: Beginner
 title: Time-stamped data
 subtitle: Time-stamped data
-beastversion: 2.7.8
+beastversion_tutorial: 2.7.8
+workflow: Basic workflow
+status: current
+keywords:
+- molecular clock
+- tip dating
+- coalescent
+- substitution models
+packages:
+- CCD
+domains:
+- epidemiology
 ---
 
 # Time-stamped data
